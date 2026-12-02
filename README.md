@@ -18,7 +18,7 @@ The dataset is for educational use, and some of its fields are clearly generated
 |---|---|
 | 📦 | **192 of 989 products** were flagged as dead stock under my definition (see below) |
 | 💰 | Those products hold **$74,918** in tied-up value (stock quantity × unit price) |
-| 🥬 | Fruits & Vegetables has the most dead-stock products (34 of the 192) and the largest tied-up value ($26,059, 35% of the total) |
+| 🥬 | Fruits & Vegetables has the most dead-stock products (66 of the 192) and the largest tied-up value ($26,059, 35% of the total) |
 | 🥫 | Oils & Fats has the highest dead-stock **rate** at 27.3%, so more than 1 in 4 of its products is stuck |
 | 🥤 | Beverages is second in tied-up value ($12,237) with fewer dead-stock products, because their unit prices are higher |
 
@@ -89,9 +89,9 @@ I ranked by how widespread the problem is (the rate). Ranking by dollar value wo
 
 ## Repository structure
 
-grocery-inventory-dead-stock-analysis/
-├── README.md
-├── Grocery_Inventory_Dead_Stock_Analysis.ipynb
-└── data/
-    ├── grocery_cleaned.csv
-    └── dead_stock_products.csv
+```
+Grocery_Inventory_Dead_Stock_Analysis/
+└── README.md
+```
+
+The notebook and data files are not in this repository yet.
